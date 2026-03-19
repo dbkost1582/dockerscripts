@@ -1,0 +1,69 @@
+# =========================
+# OS / Filesystem
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs & Temp
+# =========================
+*.log
+*.tmp
+tmp/
+temp/
+.cache/
+
+# =========================
+# Emacs
+# =========================
+
+# Org mode (nur tangling → nicht versionieren)
+*.org
+
+# Autosave files
+*#
+.#*
+
+# Backup files
+*~
+
+# Undo tree
+.undo-tree/
+
+# Projectile / other tools
+.projectile
+
+# =========================
+# Editor / IDE allgemein
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Shell / CLI
+# =========================
+
+# History / local env
+.env
+.env.*
+
+# =========================
+# Docker (optional)
+# =========================
+docker-compose.override.yml
+
+# =========================
+# Build / Generated files
+# =========================
+
+# Falls du generierten Code hast (z.B. aus org tangle)
+dist/
+build/
+out/
+
+# =========================
+# Git selbst (Sicherheitsnetz)
+# =========================
+*.swp
+*.bak
